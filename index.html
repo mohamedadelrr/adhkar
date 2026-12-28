@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أذكار الصباح والمساء</title>
+<meta name="description" content="أذكار الصباح والمساء من كتاب حصن المسلم، بعدّاد لكل ذكر، تعمل بدون إنترنت.">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preload" href="amiri-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="amiri-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="amiri-quran.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="cairo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-tab="morning">
+
+<header class="site-head">
+  <svg class="ornament" viewBox="0 0 64 64" aria-hidden="true">
+    <path d="M16 16h32v32H16z"/>
+    <path d="M32 6l26 26-26 26L6 32z"/>
+    <circle cx="32" cy="32" r="7"/>
+  </svg>
+  <h1>أذكار الصباح والمساء</h1>
+  <p class="tagline">من كتاب «حصن المسلم»</p>
+</header>
+
+<div class="sticky">
+  <nav class="tabs" role="tablist" aria-label="اختيار وقت الذكر">
+    <span class="pill" aria-hidden="true"></span>
+    <button type="button" role="tab" id="tab-morning" aria-controls="panel" aria-selected="true" data-tab="morning">الصباح</button>
+    <button type="button" role="tab" id="tab-evening" aria-controls="panel" aria-selected="false" data-tab="evening">المساء</button>
+  </nav>
+  <div class="progress-wrap">
+    <p class="progress-text" id="progress-text">أتممت <span class="done-count">٠</span> من <span class="total-count">٢٦</span></p>
+    <div class="progress" role="progressbar" aria-label="نسبة الإتمام" aria-valuemin="0" aria-valuemax="26" aria-valuenow="0">
+      <span class="bar"></span>
+    </div>
+  </div>
+</div>
+
+<main id="panel" role="tabpanel" aria-labelledby="tab-morning">
+  <p class="panel-lead" id="panel-lead"></p>
+  <div class="list" id="list"></div>
+  <div class="list-foot">
+    <button type="button" class="ghost-btn" id="reset-tab">إعادة ضبط العدّادات</button>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <p>النصوص منقولة كما هي من كتاب «حصن المسلم من أذكار الكتاب والسنة».</p>
+  <p class="offline-note">تعمل الصفحة بدون إنترنت بعد أول زيارة.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
